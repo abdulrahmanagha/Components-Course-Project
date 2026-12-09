@@ -1,0 +1,60 @@
+______________________________________________________________________
+
+      Campus Cafe Ordering System (Checkpoint 2 Baseline) 
+______________________________________________________________________
+
+--- Demonstration 1: Regular Order (No Discount) ---
+==========================================
+           CAMPUS CAFE RECEIPT
+==========================================
+Sandwich (P02) x2 @ 5.00 = 10.00
+Coffee (P01) x1 @ 2.50 = 2.50
+------------------------------------------
+Subtotal:       12.50
+Pricing Policy: No Discount
+Discount:       0.00
+Final Total:    12.50
+==========================================
+
+--- Demonstration 2: Student Order (Student Discount) ---
+==========================================
+           CAMPUS CAFE RECEIPT
+==========================================
+Sandwich (P02) x2 @ 5.00 = 10.00
+Coffee (P01) x1 @ 2.50 = 2.50
+------------------------------------------
+Subtotal:       12.50
+Pricing Policy: Student Discount
+Discount:       1.25
+Final Total:    11.25
+==========================================
+
+
+--- Automated Verification Tests (Checkpoint 2) ---
+T01 (ValidOrderNoDiscount): PASS
+T02 (ValidOrderStudentDiscount): PASS
+T03 (StudentDiscountRounding_P04): PASS
+T12-a (NoDiscount_NegativeSubtotal): PASS
+T12-b (NoDiscount_ZeroSubtotal): PASS
+T12-c (StudentDiscount_NegativeSubtotal): PASS
+T12-d (StudentDiscount_ZeroSubtotal): PASS
+EXTRA-1 (DirectPositiveSubtotal_StudentDiscount): PASS
+T04 (EmptyOrder): PASS
+T05 (UnknownProductId_P99): PASS
+T06 (ZeroQuantity): PASS
+T07 (NegativeQuantity): PASS
+T08 (QuantityAboveTen_11): PASS
+T09 (DuplicateProductId_P01): PASS
+T10 (BlankOrWhitespaceProductId): PASS
+T11 (NullOrderList): PASS
+T13 (StubNegativePayable): PASS
+T14 (StubOverSubtotal): PASS
+T15-a (NullCatalogueInOrderService): PASS
+T15-b (NullPolicyInOrderService): PASS
+T15-c (NullSummaryInDetailedFormatter): PASS
+T16-a (FiveLinesExceedsMax): PASS
+T16-b (OrderContainingNullLine): PASS
+T17 (MaxQuantityTen_P01): PASS
+T19 (DetailedReceipt_T02): PASS
+---------------------------------------------------
+Test Summary: 25 Passed, 0 Failed (Total: 25)
